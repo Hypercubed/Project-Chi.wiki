@@ -17,4 +17,4 @@ angular
   .config(['$routeProvider', configRoutes]);
 ```
 
-The dataPackage is processed using the `DataService` service (see [projectX.dataService.loadPackage](projectX.dataService.loadPackage) ) and passed as a dependency injected into the controller (using $routeProvider route resolve).
+The dataPackage is processed using the [dataService.loadPackage](projectX.dataService.loadPackage) ) and passed as a dependency injected into the controller (using $routeProvider route resolve).

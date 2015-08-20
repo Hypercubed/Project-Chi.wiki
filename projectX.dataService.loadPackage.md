@@ -25,7 +25,7 @@ the resulting JS object will be:
       "name": "letters.tsv",
       "path": "letters.tsv",
       "format": "tsv",
-      "url": "components/examples/bars/bars.tsv",
+      "url": "components/examples/bars/letters.tsv",
       "mediatype": "text/tab-separated-values",
       "content": "letter\tfrequency\nA\t.08167\nB\t.01492\nC\t.02780\n",
       "data": [

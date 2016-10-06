@@ -1,4 +1,4 @@
-The `dataService.loadPackage` method loads and processes JSON dataPackage files.  Processing includes mormaling the package URLs and loading parsing resources with known file types.  For example if the following dataPackage file is load using the `loadPackage` method
+The `dataService.loadPackage` method loads and processes JSON dataPackage files.  Processing includes normalising the package URLs and loading parsing resources with known file types.  For example, if the following dataPackage file is loaded using the `dataService.loadPackage` method
 
 ```
 {

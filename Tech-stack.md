@@ -9,9 +9,9 @@
 - [AngularJS](https://angularjs.org/)
 - [Bootstrap CSS](http://getbootstrap.com/) framework.
 - CommonJS, AMD, and ES6 modules using the [SystemJS universal dynamic module loader](https://github.com/systemjs/systemjs).
-- Visualization tools, including [BioJS modules](http://biojs.io/), [Vega and Vega-lite](http://vega.github.io/) and [Chiasm](https://github.com/curran/chiasm).
+- Visualization tools, including [BioJS modules](http://biojs.io/), [Vega and Vega-lite](http://vega.github.io/) and [Chiasm](https://github.com/curran/chiasm), [crossfilter/universe](https://github.com/crossfilter/universe).
 - For production builds ES6 into optimized, production-ready ES5 code using [Gulp](http://gulpjs.com/) and [SystemJS Builder](https://github.com/systemjs/builder).
-- [Angular UI](http://angular-ui.github.io),
+- [Angular UI](http://angular-ui.github.io), [Angular UI Grid](http://ui-grid.info/), 
 [Angular Bootstrap](http://angular-ui.github.io/bootstrap),
 [Font Awesome](http://fortawesome.github.com/Font-Awesome), and
 [LESS](http://lesscss.org)

@@ -1,4 +1,4 @@
-The `projectX.dataService` service provides support for loading dataPackage files automatically by specifying a `datapackageUrl` property in a route definition (defined using ngRoute $routeProvider).  For example, the following configuration will load the data package at `components/examples/datapackage.json`
+The `projectX.dataService` service provides support for loading Data Package files automatically by specifying a `datapackageUrl` property in a route definition (defined using ngRoute `$routeProvider`).  For example, the following configuration will load the data package at `components/examples/datapackage.json`
 
 ```
 function configRoutes($routeProvider) {
@@ -17,4 +17,4 @@ angular
   .config(['$routeProvider', configRoutes]);
 ```
 
-The dataPackage is processed using the [dataService.loadPackage](projectX.dataService.loadPackage) ) and passed as a dependency injected into the controller (using $routeProvider route resolve).
+The dataPackage is processed using [[projectX.dataService.loadPackage]] and passed as a dependency injected into the controller (using `$routeProvider` route resolve).

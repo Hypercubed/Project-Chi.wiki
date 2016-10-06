@@ -6,5 +6,5 @@
 
 # Services
 - [[Data Loading and Processing]]
-- [[projectX.dataService.loadPackage]]
-- [[projectX.dataService ($routeProvider extension)]]
+- [[dataService.loadPackage]]
+- [[dataService ($routeProvider extension)]]

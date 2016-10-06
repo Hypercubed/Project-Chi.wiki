@@ -4,8 +4,7 @@
 
 [[Tech stack]]
 
-[[Data Loading and Processing]]
-
-[[projectX.dataService.loadPackage]]
-
-[[projectX.dataService ($routeProvider extension)]]
+# Services
+- [[Data Loading and Processing]]
+- [[projectX.dataService.loadPackage]]
+- [[projectX.dataService ($routeProvider extension)]]

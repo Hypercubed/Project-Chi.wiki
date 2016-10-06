@@ -1,9 +1,10 @@
 - Build tool modules are installed using npm.
-- Browser modules are installed using jspm.
+- Browser modules are installed and configured using jspm.
 
 - ECMAScript 6 (ES6)/ ECMAScript 2015 (ES2015) JavaScript modules.
 - [XO JavaScript linter](https://github.com/sindresorhus/xo)
 - [Cypress](https://github.com/cypress-io/cypress) engine for integration tests.
+- [BrowserSync](https://www.browsersync.io/) for development.
 
 - [AngularJS](https://angularjs.org/)
 - [Bootstrap CSS](http://getbootstrap.com/) framework.

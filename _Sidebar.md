@@ -6,6 +6,8 @@
 
 [[CLI]]
 
+[[File Structure]]
+
 # Services
 - [[Data Loading and Processing]]
 - [[dataService.loadPackage]]

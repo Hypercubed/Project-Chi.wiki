@@ -33,7 +33,7 @@ For example:
 function configRoutes($routeProvider) {
 
   $routeProvider
-  .when('/examples.:id', {
+  .when('/examples/:id', {
     templateUrl: 'components/examples/index.html',
     controller: 'ExamplesCtrl',
     datapackage: $routeParams => {

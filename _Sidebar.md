@@ -1,5 +1,7 @@
 [[Home]]
 
+[[Setup]]
+
 [[Overview (Not a framework)]]
 
 [[Tech stack]]

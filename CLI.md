@@ -17,6 +17,6 @@ By default all content in the `app` directory will be served by the development 
 
 * `gulp dev --dataset=./dataset/extra`
 
-	runs the development server, serving the combination of the `app` directory and `dataset/extra` directories as the web root.  Files in `dataset/extra/app` override `app` and `dataset/extra/gulp/config.js` augments (deep-extends) `gulp/config.js`.  If no dataset is given `./dataset/example` is assumed.
+	runs the development server, serving the combination of the `app` directory and `dataset/extra` directories as the web root.  Files in `dataset/extra/app` override `app` and `dataset/extra/gulp/config.js` augments (deep-extends) `gulp/config.js`.  If no dataset is given `./dataset/example` is assumed. Note that the dataset path as a file system path relative to the current working directory.
 
 * The `gulp build`, `gulp dist`, `gulp deploy` all work similarly.

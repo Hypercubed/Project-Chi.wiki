@@ -18,7 +18,10 @@
 # Examples
 
 - [Project-χ](http://hypercubed.github.io/Project-Chi/)
-- [DEIVA](https://hypercubed.github.io/DEIVA/)
 - [PCA Example](https://thorwahlestedt.github.io/thor-chi/#/examples/pca)
 - [Chi-LIB](https://mhebrard.github.io/chi-lib/)
 - [A Vennerable Challenge](https://hypercubed.github.io/venn-chi/)
+
+# In use
+
+- [DEIVA](https://hypercubed.github.io/DEIVA/)

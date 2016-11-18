@@ -12,3 +12,9 @@
 - [[Data Loading and Processing]]
 - [[dataService.loadPackage]]
 - [[dataService ($routeProvider extension)]]
+
+# Examples
+
+- [Project-χ](http://hypercubed.github.io/Project-Chi/)
+- [DEIVA](https://hypercubed.github.io/DEIVA/)
+- [PCA Example](https://thorwahlestedt.github.io/thor-chi/#/examples/pca)

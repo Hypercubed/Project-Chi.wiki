@@ -4,6 +4,8 @@
 
 [[Tech stack]]
 
+[[CLI]]
+
 # Services
 - [[Data Loading and Processing]]
 - [[dataService.loadPackage]]
